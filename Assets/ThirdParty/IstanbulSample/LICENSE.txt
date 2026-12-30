@@ -1,0 +1,42 @@
+UBE Dev Asset License v1.0
+==========================
+
+Copyright (c) 2026 UBE Dev (Umut Berkay Erdoğan). All rights reserved
+except as granted below.
+
+By purchasing or downloading this asset pack you receive a perpetual,
+worldwide, non-exclusive licence to use the assets as follows.
+
+YOU MAY
+- Use the assets in unlimited commercial and non-commercial projects:
+  games, apps, films, animations, renders, prototypes, game jams and
+  client work.
+- Modify, recolour, combine and remix the assets in any way.
+- Ship the assets inside your compiled or packaged product, for example
+  a game build or a rendered video.
+- Share the assets with your team members who work on the same project.
+
+YOU MAY NOT
+- Resell, redistribute, sublicense or give away the assets, whether
+  modified or not, as stand-alone files or as part of another asset
+  pack, template, kit or marketplace listing.
+- Upload the source files to a public repository or file-sharing site
+  in a way that lets other people extract them.
+- Use the assets to train, fine-tune or evaluate generative AI models,
+  or include them in datasets for that purpose.
+- Use the assets in a trademark or logo.
+
+CREDIT
+Credit is appreciated but not required:
+"3D assets by UBE Dev (ubedev.com)".
+
+THIRD-PARTY CONTENT
+Some packs contain CC0 (public domain) material, for example Poly Haven
+textures or Blender Studio Human Base Meshes. Those parts stay CC0 and
+are listed in the pack's LICENSES_THIRD_PARTY file. Fonts, where
+included, keep their own SIL Open Font License.
+
+NO WARRANTY
+The assets are provided "as is", without warranty of any kind.
+
+Questions or a custom licence: hello@ubedev.com

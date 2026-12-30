@@ -1,0 +1,502 @@
+{
+  "MM_City_Asphalt": {
+    "shader": "URP/Lit",
+    "textures": {
+      "baseColor": "Textures/asphalt_05_diffn_1k.png",
+      "normal": "Textures/asphalt_05_nor_1k.jpg",
+      "metallicSmoothness": "Textures/asphalt_05_ms_1k.png",
+      "occlusion": "Textures/asphalt_05_ao_1k.jpg"
+    },
+    "tiling": [
+      0.33333334,
+      0.33333334
+    ],
+    "metallic": 0.0,
+    "smoothness": 1.0,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_City_Asphalt_Repair": {
+    "shader": "URP/Lit",
+    "textures": {
+      "baseColor": "Textures/road_damaged_diffn_1k.png",
+      "normal": "Textures/road_damaged_nor_1k.jpg",
+      "metallicSmoothness": "Textures/road_damaged_ms_1k.png",
+      "occlusion": "Textures/road_damaged_ao_1k.jpg"
+    },
+    "tiling": [
+      0.33333334,
+      0.33333334
+    ],
+    "metallic": 0.0,
+    "smoothness": 1.0,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_City_Concrete_Curb": {
+    "shader": "URP/Lit",
+    "textures": {
+      "baseColor": "Textures/concrete_floor_worn_001_diff_1k.jpg",
+      "normal": "Textures/concrete_floor_worn_001_nor_1k.jpg",
+      "metallicSmoothness": "Textures/concrete_floor_worn_001_ms_1k.png",
+      "occlusion": "Textures/concrete_floor_worn_001_ao_1k.jpg"
+    },
+    "tiling": [
+      0.8333333,
+      0.8333333
+    ],
+    "metallic": 0.0,
+    "smoothness": 1.0,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_City_Concrete_Pavement": {
+    "shader": "URP/Lit",
+    "textures": {
+      "baseColor": "Textures/concrete_pavement_03_diffn_1k.png",
+      "normal": "Textures/concrete_pavement_03_nor_1k.jpg",
+      "metallicSmoothness": "Textures/concrete_pavement_03_ms_1k.png",
+      "occlusion": "Textures/concrete_pavement_03_ao_1k.jpg"
+    },
+    "tiling": [
+      0.625,
+      0.625
+    ],
+    "metallic": 0.0,
+    "smoothness": 1.0,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_City_Metal_Steel": {
+    "shader": "URP/Lit",
+    "textures": {},
+    "metallic": 0.85,
+    "smoothness": 0.55,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      0.3,
+      0.31,
+      0.33,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Int_PBR_ABS": {
+    "shader": "UBEDev/Lit Vertex Tint",
+    "textures": {
+      "normal": "Textures/ABS_NormalGL_1k.png",
+      "metallicSmoothness": "Textures/ABS_Rough_1k_ms.png"
+    },
+    "metallic": 0.0,
+    "smoothness": 1.0,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Int_PBR_Chrome": {
+    "shader": "UBEDev/Lit Vertex Tint",
+    "textures": {
+      "normal": "Textures/BrushedMetal_NormalGL_1k.png",
+      "metallicSmoothness": "Textures/BrushedMetal_Rough_1k_ms_m.png"
+    },
+    "metallic": 1.0,
+    "smoothness": 1.0,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      0.9163,
+      0.9261,
+      0.9357,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Int_PBR_Glass": {
+    "shader": "UBEDev/Lit Vertex Tint",
+    "textures": {
+      "normal": "Textures/Glass_NormalGL_1k.png",
+      "metallicSmoothness": "Textures/Glass_Rough_1k_ms.png"
+    },
+    "metallic": 0.0,
+    "smoothness": 1.0,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 1.0,
+    "baseColor": [
+      0.9822,
+      0.9956,
+      1.0,
+      0.18
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Int_PBR_GraniteTile": {
+    "shader": "UBEDev/Lit Vertex Tint",
+    "textures": {
+      "baseColor": "Textures/granite_tile_03_diff_1k.jpg",
+      "normal": "Textures/granite_tile_03_nor_1k.jpg",
+      "metallicSmoothness": "Textures/granite_tile_03_rough_1k_ms.png",
+      "occlusion": "Textures/granite_tile_03_ao_1k.jpg"
+    },
+    "tiling": [
+      0.8333333,
+      0.8333333
+    ],
+    "metallic": 0.0,
+    "smoothness": 1.0,
+    "bumpscale": 0.4,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Int_PBR_LED": {
+    "shader": "UBEDev/Lit Vertex Tint",
+    "textures": {},
+    "metallic": 0.0,
+    "smoothness": 0.85,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissionColor": [
+      1.9,
+      1.92,
+      2.0,
+      2.0
+    ]
+  },
+  "MM_Int_PBR_Laminate": {
+    "shader": "UBEDev/Lit Vertex Tint",
+    "textures": {
+      "normal": "Textures/PrintCoat_NormalGL_1k.png",
+      "metallicSmoothness": "Textures/PrintCoat_Rough_1k_ms.png"
+    },
+    "metallic": 0.0,
+    "smoothness": 1.0,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Int_PBR_Plaster": {
+    "shader": "UBEDev/Lit Vertex Tint",
+    "textures": {
+      "baseColor": "Textures/white_stucco_diff_1k.jpg",
+      "normal": "Textures/white_stucco_nor_1k.jpg",
+      "metallicSmoothness": "Textures/white_stucco_rough_1k_ms.png",
+      "occlusion": "Textures/white_stucco_ao_1k.jpg"
+    },
+    "tiling": [
+      0.5,
+      0.5
+    ],
+    "metallic": 0.0,
+    "smoothness": 1.0,
+    "bumpscale": 0.3,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Int_PBR_PowderCoat": {
+    "shader": "UBEDev/Lit Vertex Tint",
+    "textures": {
+      "normal": "Textures/PowderCoat_NormalGL_1k.png",
+      "metallicSmoothness": "Textures/PowderCoat_Rough_1k_ms.png"
+    },
+    "metallic": 0.0,
+    "smoothness": 1.0,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Int_PBR_Rubber": {
+    "shader": "UBEDev/Lit Vertex Tint",
+    "textures": {
+      "normal": "Textures/PowderCoat_NormalGL_1k.png"
+    },
+    "metallic": 0.0,
+    "smoothness": 0.22000003,
+    "bumpscale": 0.6,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Int_PBR_Stainless": {
+    "shader": "UBEDev/Lit Vertex Tint",
+    "textures": {
+      "normal": "Textures/BrushedMetal_NormalGL_1k.png",
+      "metallicSmoothness": "Textures/BrushedMetal_Rough_1k_ms_m.png"
+    },
+    "metallic": 1.0,
+    "smoothness": 1.0,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      0.7797,
+      0.7918,
+      0.8036,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Int_PrintTrim": {
+    "shader": "UBEDev/Lit Vertex Tint",
+    "textures": {
+      "baseColor": "Textures/Shop_Print_Atlas_1024.png"
+    },
+    "tiling": [
+      1.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "smoothness": 0.45,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Prop_ReflWhite": {
+    "shader": "URP/Lit",
+    "textures": {},
+    "metallic": 0.0,
+    "smoothness": 0.45,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      0.7,
+      0.7,
+      0.68,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Road_DrainSlot": {
+    "shader": "URP/Lit",
+    "textures": {},
+    "metallic": 0.0,
+    "smoothness": 0.3,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      0.01,
+      0.01,
+      0.012,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Road_Paint_White": {
+    "shader": "URP/Lit",
+    "textures": {},
+    "metallic": 0.1,
+    "smoothness": 0.78,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      0.8,
+      0.8,
+      0.8,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "MM_Road_Tactile": {
+    "shader": "URP/Lit",
+    "textures": {},
+    "metallic": 0.0,
+    "smoothness": 0.3,
+    "bumpscale": 1.0,
+    "cutoff": 0.5,
+    "surface": 0.0,
+    "baseColor": [
+      0.6,
+      0.45,
+      0.03,
+      1.0
+    ],
+    "emissionColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  }
+}

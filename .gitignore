@@ -1,0 +1,10 @@
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+Builds/
+.DS_Store
+
+/Assets/ThirdParty/IstanbulSample/
+/Assets/GeneratedIstanbul/CityMesh_*.asset*
